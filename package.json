@@ -1,0 +1,61 @@
+{
+  "name": "dsh-kimi-usage",
+  "version": "1.0.0",
+  "description": "DeepSeek Harness web 插件：读取本地 Kimi Code CLI 的 OAuth 凭据，查询 Kimi For Coding 套餐用量（5 小时窗口 / 每周配额 / 会员等级），显示在输入框下方状态栏。",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-runtime",
+        "@deepseek-ai/dsh-client-ui-slots"
+      ]
+    }
+  },
+  "files": [
+    "lib/index.js",
+    "lib/client.js",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE",
+    "install.ps1"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zhenhongshuiwuyue-glitch/dsh-kimi-usage.git"
+  },
+  "homepage": "https://github.com/zhenhongshuiwuyue-glitch/dsh-kimi-usage",
+  "keywords": [
+    "deepseek",
+    "harness",
+    "dsh",
+    "dsh-plugin",
+    "kimi",
+    "kimi-code",
+    "moonshot",
+    "usage",
+    "quota"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "peerDependencies": {
+    "react": "^18.2.0"
+  },
+  "peerDependenciesMeta": {
+    "react": {
+      "optional": true
+    }
+  }
+}
